@@ -1,0 +1,18 @@
+{
+  "name": "cursor-agent-demo-ale",
+  "version": "0.1.0",
+  "private": true,
+  "description": "App do Aluno — rotinas de engajamento e notificação de prazos",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/**/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
